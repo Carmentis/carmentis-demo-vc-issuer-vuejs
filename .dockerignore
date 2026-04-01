@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+src
+public
+*.ts
+*.json
+*.md
+vite.config.ts
+tsconfig*.json
+env.d.ts
+.vscode

@@ -6,7 +6,7 @@ import type { JsonRpcSuccessResponse } from '@cmts-dev/carmentis-sdk-json-rpc'
 
 
 const relayUrl = ref('https://relay.testnet.carmentis.io')
-const API_BASE = import.meta.env.VITE_API_BASE ?? '/vc'
+const API_BASE = import.meta.env.VITE_API_BASE ?? '/api/vc'
 
 // ── Form fields ──────────────────────────────────────────────────────────────
 const firstname = ref('John')
